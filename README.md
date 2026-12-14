@@ -27,7 +27,7 @@
 | | |
 | --- | --- |
 | Video (3 minutes) | `<add-video-link>` |
-| Live app | `http://localhost:3000` (Landing) · `http://localhost:3000/console` (Console) |
+| Live app | [shiftrelay-five.vercel.app](https://shiftrelay-five.vercel.app/) (Frontend) · [shiftrelay-r98r.onrender.com](https://shiftrelay-r98r.onrender.com) (Backend) |
 | Slides (PDF) | [docs/slides.pdf](docs/slides.pdf) |
 | Problem statement | PS-06 · Multi-Agent & Team Memory ([all statements](https://www.buildathon.studio1hq.com/problem-statements)) |
 
@@ -98,8 +98,8 @@ Never commit `.env` or `.env.local`. Keep `GENIFFY_API_KEY` in server code only.
 
 | Layer | Choice |
 | --- | --- |
-| Frontend | Next.js 15 (App Router), React, TypeScript, Tailwind CSS |
-| Backend | Next.js Node.js API Routes |
+| Frontend | Next.js 15 (App Router), React, TypeScript, Tailwind CSS (Vercel) |
+| Backend | Next.js Node.js API Routes (Render) |
 | AI model | Gemini (`gemini-3.5-flash-lite` via `@google/genai`) |
 | Memory | Geniffy (`geniffy` Node SDK) |
 
