@@ -103,7 +103,7 @@ Never commit `.env` or `.env.local`. Keep `GENIFFY_API_KEY` in server code only.
 | AI model | Gemini (`gemini-3.5-flash-lite` via `@google/genai`) |
 | Memory | Geniffy (`geniffy` Node SDK) |
 
-## Team
+## Team - Capture The Flag
 
 | Name | Role | GitHub |
 | --- | --- | --- |
