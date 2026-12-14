@@ -26,7 +26,7 @@
 
 | | |
 | --- | --- |
-| Video (3 minutes) | `<add-video-link>` |
+| Video (3 minutes) | [docs/ShiftRelay_Demo_Overview.mp4](docs/ShiftRelay_Demo_Overview.mp4) |
 | Live app | [shiftrelay-five.vercel.app](https://shiftrelay-five.vercel.app/) (Frontend) · [shiftrelay-r98r.onrender.com](https://shiftrelay-r98r.onrender.com) (Backend) |
 | Slides (PDF) | [docs/slides.pdf](docs/slides.pdf) |
 | Problem statement | PS-06 · Open Innovation (Any domain) ([all statements](https://www.buildathon.studio1hq.com/problem-statements)) |
