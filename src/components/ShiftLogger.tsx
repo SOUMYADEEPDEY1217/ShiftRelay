@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { Loader2, CheckCircle2, AlertCircle, Sparkles } from 'lucide-react';
 import type { AgentRole } from '@/types/shift';
+import { apiUrl } from '@/lib/api';
 
 type HandoverTag = 'Blocker' | 'Decision' | 'Next Step';
 
@@ -55,7 +56,7 @@ export default function ShiftLogger({
     const taggedNote = selectedTag ? `[${selectedTag}] ${note.trim()}` : note.trim();
 
     try {
-      const res = await fetch('/api/handover', {
+      const res = await fetch(apiUrl('/api/handover'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ projectId, role, note: taggedNote }),

@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useCallback } from 'react';
 import { X, RefreshCw, Loader2, Copy, Check, Download, Search } from 'lucide-react';
+import { apiUrl } from '@/lib/api';
 
 interface MemoryInspectorProps {
   isOpen: boolean;
@@ -72,7 +73,7 @@ export default function MemoryInspector({
     setStatusMessage(null);
     setConfirmWipe(false);
     try {
-      const res = await fetch(`/api/memory?projectId=${encodeURIComponent(projectId)}`);
+      const res = await fetch(apiUrl(`/api/memory?projectId=${encodeURIComponent(projectId)}`));
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
         throw new Error(data.error || `Failed to load memory (${res.status})`);
@@ -106,7 +107,7 @@ export default function MemoryInspector({
     setIsCorrecting(true);
     setStatusMessage(null);
     try {
-      const res = await fetch('/api/memory', {
+      const res = await fetch(apiUrl('/api/memory'), {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ projectId, correction: correction.trim() }),
@@ -140,7 +141,7 @@ export default function MemoryInspector({
     setIsDeleting(true);
     setStatusMessage(null);
     try {
-      const res = await fetch(`/api/memory?projectId=${encodeURIComponent(projectId)}`, {
+      const res = await fetch(apiUrl(`/api/memory?projectId=${encodeURIComponent(projectId)}`), {
         method: 'DELETE',
       });
 

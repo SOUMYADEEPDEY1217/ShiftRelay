@@ -13,6 +13,7 @@ import {
   Download,
 } from 'lucide-react';
 import type { AgentRole, StructuredBriefing } from '@/types/shift';
+import { apiUrl } from '@/lib/api';
 
 interface BriefingBoardProps {
   projectId: string;
@@ -59,7 +60,7 @@ export default function BriefingBoard({
     setIsLoading(true);
     setError(null);
     try {
-      const res = await fetch('/api/briefing', {
+      const res = await fetch(apiUrl('/api/briefing'), {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
