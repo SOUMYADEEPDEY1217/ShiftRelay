@@ -26,7 +26,7 @@
 
 | | |
 | --- | --- |
-| Video (3 minutes) | [docs/ShiftRelay_Real_Screen_Demo.mp4](docs/ShiftRelay_Real_Screen_Demo.mp4) |
+| Video (3 minutes) | [YouTube Demo](https://youtu.be/hXfqDalnHkM) · [docs/ShiftRelay_Real_Screen_Demo.mp4](docs/ShiftRelay_Real_Screen_Demo.mp4) |
 | Live app | [shiftrelay-five.vercel.app](https://shiftrelay-five.vercel.app/) (Frontend) · [shiftrelay-r98r.onrender.com](https://shiftrelay-r98r.onrender.com) (Backend) |
 | Slides (PDF) | [docs/slides.pdf](docs/slides.pdf) |
 | Problem statement | PS-06 · Open Innovation (Any domain) ([all statements](https://www.buildathon.studio1hq.com/problem-statements)) |
@@ -113,7 +113,7 @@ Never commit `.env` or `.env.local`. Keep `GENIFFY_API_KEY` in server code only.
 
 - [x] The demo shows save, return, retrieve and continue
 - [x] Geniffy is used in the core flow, with links to the files above
-- [ ] The 3-minute video and the slides (PDF) are linked
+- [x] The 3-minute video and the slides (PDF) are linked
 - [x] `.env.example` is included and no keys are committed
 - [ ] The developer feedback form is submitted
 
