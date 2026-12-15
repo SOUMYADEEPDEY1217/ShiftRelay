@@ -61,6 +61,16 @@ When an AI coding agent or human teammate finishes a late-night sprint—or swit
 
 ## How it works
 
+```mermaid
+flowchart LR
+  UI["Vercel Frontend<br/>(Next.js App Router)"] -->|POST /api/handover| API["Render Backend<br/>(Node.js API Routes)"]
+  UI -->|POST /api/briefing| API
+  UI -->|GET / PATCH / DELETE /api/memory| API
+  API -->|"remember() / recall() / context() / correct() / forgetSpace()"| Geniffy[("Geniffy Memory<br/>team_&lt;projectId&gt;")]
+  API -->|"&lt;memory&gt; + task cue"| Gemini["Gemini 3.5 Flash Lite<br/>(Structured JSON)"]
+  Gemini -->|"{ deadEndsToAvoid, verifiedDecisions, nextPriorityTask }"| UI
+```
+
 1. **Frontend (`src/app/page.tsx`, `src/app/console/page.tsx`)** provides the landing overview and the interactive Shift Handover Console.
 2. **Backend API Routes (`src/app/api/*`)** run strictly on the `nodejs` runtime, keeping `GENIFFY_API_KEY` and `GEMINI_API_KEY` off the client.
 3. **Geniffy (`src/lib/memory.ts`)** persists and recalls shared team context, while **Gemini (`gemini-3.5-flash-lite`)** structures the recalled `<memory>` payload into a 3-column handover board.
